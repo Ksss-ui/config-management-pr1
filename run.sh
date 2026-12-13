@@ -1,2 +1,3 @@
 #!/bin/bash
-python3 src/main.py "$@"
+cd "$(dirname "$0")"
+python3 -m src.main "$@"
