@@ -1,20 +1,15 @@
-import argparse
+from src.config import load_configuration
 from src.gui import ShellEmulator
 
-def parse_arguments():
-    parser = argparse.ArgumentParser(description="Эмулятор оболочки ОС")
-    parser.add_argument(
-        "--vfs", 
-        type=str, 
-        default="default_vfs", 
-        help="Имя или путь к файлу VFS"
-    )
-    return parser.parse_args()
 
 def main():
-    args = parse_arguments()
-    app = ShellEmulator(vfs_name=args.vfs)
+    config = load_configuration()
+    app = ShellEmulator(
+        vfs_path=config["vfs_path"],
+        script_path=config["script_path"]
+    )
     app.run()
+
 
 if __name__ == "__main__":
     main()

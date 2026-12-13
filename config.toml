@@ -1,0 +1,2 @@
+vfs_path = "test_vfs.csv"
+script_path = "test_script.txt"

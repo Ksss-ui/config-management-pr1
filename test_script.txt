@@ -1,0 +1,4 @@
+ls
+cd /home
+non_existent_command
+ls
